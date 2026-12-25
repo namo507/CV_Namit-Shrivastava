@@ -1,106 +1,36 @@
-# Namit Shrivastava | Curriculum Vitae
+# Namit Shrivastava
 
-Welcome to my professional CV repository. This space contains my up-to-date curriculum vitae, showcasing my academic journey, research accomplishments, and professional experience in data science and survey methodology.
+**Survey methodology · Machine learning · Computational social science**
 
-## About This Repository
+[Read my four-page CV](CV_NS_PhD_UCSD.pdf) · [Research website](https://namo507.github.io/) · [ORCID](https://orcid.org/0009-0005-7920-8350) · [LinkedIn](https://www.linkedin.com/in/namit-shrivastava-baab47204/)
 
-This repository serves as a centralized location for my current CV, making it easily accessible for academic collaborations, research opportunities, and professional networking.
+I study what happens to a measurement as it moves from a source record to a model. Which communities disappear when we join two datasets? How much does a sentiment estimate change when we switch from human writing to generated text? Those questions connect my work in survey research, geospatial analysis and natural language processing.
 
-## 📄 Document Available
+## A research example
 
-**CV_NS_PhD_UCSD.pdf** (Current Version)
-My comprehensive curriculum vitae detailing:
-* Educational background and qualifications
-* Research experience and ongoing projects
-* Publications and academic contributions
-* Professional skills and technical expertise
-* Awards, certifications, and recognition
+At the University of Michigan's Institute for Social Research, I worked on linking broadband, demographic and health data at the census-tract level. A statewide coverage figure can hide gaps concentrated in rural areas. Breaking the analysis out by urbanicity made it possible to examine those gaps before interpreting the models.
 
-*Note: For easier access, this file will be renamed to `CV_Namit.pdf` in an upcoming update.*
+```mermaid
+flowchart TD
+    A["FCC broadband data"] --> D["Link records by census tract"]
+    B["American Community Survey"] --> D
+    C["CDC health data"] --> D
+    D --> E["Check missingness by rural and urban group"]
+    E --> F["Examine time coverage and spatial clustering"]
+    F --> G["Compare associations across groups"]
+```
 
-## 🎓 Quick Overview
+Pages 1–2 of the CV describe the data integration and quality checks. The same pages cover a different kind of matching problem at Legistify, where I worked on image search and phonetic comparisons for trademark review.
 
-**Current Position:** Graduate Researcher  
-**Institution:** University of Michigan's Institute for Social Research  
-**Focus Areas:** Survey methodology, causal inference, geospatial epidemiology, statistical modeling
+## Selected work
 
-**Education:**  
-Master of Science, Survey & Data Science (Data Science Track)  
-University of Maryland, College Park | Aug 2024 - May 2026
+| If you're interested in… | Start here |
+|---|---|
+| Text as a measure of public opinion | [Electric vehicle sentiment](https://github.com/namo507/AAPOR-Project-EV-Sentiment-Analysis) follows our team's comparison of Reddit discussions, news coverage and model-generated responses for the 80th AAPOR Annual Conference. |
+| Survey design | [Applied sampling](https://github.com/namo507/Applied-Sampling-Methods) shows how the allocation of interviews changes the precision of an estimate. |
+| Responsible data use | [Data privacy teaching materials](https://github.com/namo507/TA-Files-SURV-Data-Privacy) connect disclosure protection with the statistical information retained in a release. |
+| Civil engineering | [Performance-based seismic design](https://github.com/namo507/Study-Oriented-Project) compares how three steel frames respond to increasing lateral loads. |
 
-## 🔬 Research Interests
+My training spans civil engineering with a data science minor at BITS Pilani and survey and data science at the University of Maryland. Pages 3–4 cover publications, projects, technical skills and service.
 
-My research agenda centers on developing trustworthy data integration frameworks that combine:
-* Survey methodology principles with generative AI
-* Deep learning architectures for automated data collection
-* Privacy-preserving computational methods
-* Advanced statistical modeling techniques
-* Geospatial epidemiological analysis
-
-## 📚 Academic Contributions
-
-I have published research in peer-reviewed venues and presented at professional conferences including AAPOR (American Association for Public Opinion Research), focusing on:
-* Transformer-based sentiment analysis methodologies
-* Large-scale census tract data with complex missing patterns
-* Stratified analytical frameworks for epidemiological research
-* Quality assurance in automated data collection
-
-## 💼 Professional Experience
-
-**Graduate Student Research Assistant**  
-University of Michigan, Institute for Social Research  
-Working on geospatial epidemiological research, developing analytical frameworks for census data with complex missing data patterns.
-
-**Dean's Fellowship Recipient**  
-Recognition for academic excellence and research potential in survey and data science methodologies.
-
-## 🛠️ Technical Expertise
-
-* **Statistical Analysis:** Advanced modeling, causal inference, experimental design
-* **Programming:** Python, R, and specialized survey research tools
-* **Machine Learning:** Deep learning, transformer models, generative AI applications
-* **Data Science:** Large-scale data processing, quality assurance, privacy methods
-* **Research Methods:** Survey design, sampling, weighting, data integration
-
-## 📬 Contact & Professional Links
-
-For the most current version of my CV or to discuss research collaborations, please reach out through:
-* **Email:** namit507@gmail.com
-* **LinkedIn:** [Profile Link](https://www.linkedin.com/in/namit-shrivastava)
-* **GitHub:** [github.com/namo507](https://github.com/namo507)
-* **Location:** College Park, MD
-* **Phone:** (240) 476-8513
-
-## 🎯 Career Aspirations
-
-I'm passionate about advancing automated data collection, quality assurance, and responsible measurement at scale. My work aims to bridge survey methodology with cutting-edge AI technologies while maintaining rigorous statistical standards and ethical data practices.
-
-## 📋 Document Updates
-
-This repository is regularly updated to reflect:
-* New publications and research outputs
-* Additional professional experience
-* Recent awards and recognition
-* Updated skills and certifications
-* Conference presentations and talks
-
-*Last Updated: December 2025*
-
-## 🌐 Related Repositories
-
-For more detailed project work, please explore:
-* [Portfolio](https://github.com/namo507/Portfolio) - Academic projects and research papers
-* [AAPOR-Project-EV-Sentiment-Analysis](https://github.com/namo507/AAPOR-Project-EV-Sentiment-Analysis) - Electric vehicle sentiment research
-* Other repositories showcasing machine learning, statistical analysis, and survey research implementations
-
-## 📖 Usage Note
-
-This CV is provided for:
-* Academic review and collaboration discussions
-* Professional networking and opportunity assessment
-* Reference for published research and methodologies
-* Verification of academic credentials and experience
-
-For formal applications or official purposes, please request the most current version directly via email.
-
-*This repository maintains a professional record of my academic and research journey in data science, survey methodology, and computational social science.*
+The PDF is a dated record of my experience. For recent work, see my [research website](https://namo507.github.io/). For a CV tailored to a position or collaboration, [contact me by email](mailto:namit507@gmail.com).
